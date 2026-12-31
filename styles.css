@@ -51,7 +51,12 @@ a:focus-visible {
   outline-offset: 5px;
 }
 
-.profile-link { font-weight: 650; }
+.profile-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  font-weight: 650;
+}
 
 section {
   border-top: 1px solid var(--line);
