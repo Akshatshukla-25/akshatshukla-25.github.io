@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>npx queryguard | Install and run the QueryGuard CLI</title>
+    <meta name="description" content="Install and run npx queryguard, the Node.js CLI by Akshat Shukla for catching SQL and Redis query regressions in CI.">
+    <link rel="canonical" href="https://akshatshukla-25.github.io/queryguard/">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="npx queryguard | Install and run the QueryGuard CLI">
+    <meta property="og:description" content="Install QueryGuard from npm and catch SQL and Redis query regressions in Node.js tests.">
+    <meta property="og:url" content="https://akshatshukla-25.github.io/queryguard/">
+    <meta name="theme-color" content="#101820">
+    <link rel="stylesheet" href="../styles.css">
+  </head>
+  <body>
+    <main class="guide">
+      <header>
+        <a href="../">Akshat Shukla</a>
+        <h1>npx queryguard</h1>
+        <p>QueryGuard catches SQL and Redis query regressions in Node.js tests. It compares query counts against a version-controlled baseline so CI can catch new N+1 loops and unexpected query growth.</p>
+        <nav class="profile-links" aria-label="Project links">
+          <a href="https://github.com/Akshatshukla-25/queryguard">GitHub <span aria-hidden="true">↗</span></a>
+          <a href="https://www.npmjs.com/package/@akshat21shukla/queryguard">npm package <span aria-hidden="true">↗</span></a>
+        </nav>
+      </header>
+      <section aria-labelledby="install">
+        <h2 id="install">Install and run QueryGuard</h2>
+        <p>Requires Node.js 22 or later. Run these commands from your Node.js project:</p>
+        <pre><code>npm install --save-dev @akshat21shukla/queryguard
+npx queryguard init</code></pre>
+        <p>The npm package is scoped, and <code>queryguard</code> is the executable it installs. To run the CLI without adding it to your project, use its full package name:</p>
+        <pre><code>npx @akshat21shukla/queryguard --help</code></pre>
+      </section>
+      <section aria-labelledby="checks">
+        <h2 id="checks">Run a regression check</h2>
+        <p>Follow the GitHub quick start to <a href="https://github.com/Akshatshukla-25/queryguard#quick-start">connect QueryGuard to Vitest and your database clients</a>. Capture a baseline from a known-good test run, then compare later runs against it:</p>
+        <pre><code>npx queryguard baseline
+npx queryguard test</code></pre>
+      </section>
+    </main>
+  </body>
+</html>

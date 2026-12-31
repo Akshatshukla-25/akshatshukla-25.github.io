@@ -78,3 +78,22 @@ article {
 }
 
 article p { margin: 0.65rem 0 0; }
+
+.guide section { margin-top: 2.5rem; }
+
+.guide h1 {
+  margin-top: 1.5rem;
+  font-size: clamp(2.25rem, 8vw, 5rem);
+}
+
+.guide p { max-width: 42rem; }
+
+.guide pre {
+  padding: 1rem;
+  overflow-x: auto;
+  background: #17242d;
+  border: 1px solid var(--line);
+  border-radius: 0.5rem;
+}
+
+.guide code { color: var(--accent); }
